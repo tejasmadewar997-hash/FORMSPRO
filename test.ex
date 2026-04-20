@@ -1,0 +1,1 @@
+cd /home/kartik/Formpro && curl -s -L -H "Content-Type: text/plain" --data-raw '{"action":"init"}' "https://script.google.com/macros/s/AKfycbwbZ3UlJ8U1Fma0Y3UuZelEae1sI2fxxnd6OXHZd1vTZ2I5ntSt_UxtDUEtEpzUOOyX/exec"
